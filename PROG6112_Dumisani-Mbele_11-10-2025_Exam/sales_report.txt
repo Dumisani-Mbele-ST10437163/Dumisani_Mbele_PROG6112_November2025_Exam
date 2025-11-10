@@ -1,0 +1,7 @@
+Sales report
+
+Total Sales  : 2200
+Average Sale : 733
+Sales over limit     : 2
+Sales under limit     : 4
+
